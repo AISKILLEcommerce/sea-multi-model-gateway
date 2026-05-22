@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.pytest_cache/
+.venv/
+redis_data/
+key-manager/data/*.db
+key-manager/data/*.sqlite*
+output/
+.DS_Store
+
